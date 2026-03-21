@@ -19,7 +19,7 @@ TypeScript (optional but recommended)
 AsyncStorage / FileSystem for storage handling
 📦 Installation
 1. Clone the repository
-git clone https://github.com/your-username/camera-app.git
+git clone https://github.com/emannnx/camera-app.git
 cd camera-app
 2. Install dependencies
 npm install
